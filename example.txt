@@ -1,0 +1,9 @@
+Welcome to Blind-Assist!
+
+This is a sample text file that demonstrates how the Blind-Assist tool can read text content aloud.
+
+The tool is designed to help visually impaired users by converting written text into speech, making digital content more accessible.
+
+You can use this tool to read documents, emails, web content, or any other text-based information.
+
+Thank you for using Blind-Assist!
